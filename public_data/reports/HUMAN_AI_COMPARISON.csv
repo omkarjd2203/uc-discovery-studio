@@ -1,0 +1,121 @@
+﻿input_id,question_id,human_answer,ai_answer,status,error_category
+UC-0714,Q1,"[""Appliance & AC Repair""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0714,Q2,"[""Quality & Reliability"", ""Post-service Support""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0714,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0714,Q4,"[""Service Quality"", ""Customer Support""]","[""Trust & Professional Behaviour""]",Mismatch,Decision driver
+UC-0714,Q5,"[""Unwilling to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0714,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0125,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0125,Q2,"[""Quality & Reliability""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0125,Q3,"[""Satisfied""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0125,Q4,"[""Service Quality"", ""Trust & Professional Behaviour""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0125,Q5,"[""Willing to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0125,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0028,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0028,Q2,"[""Post-service Support""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0028,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0028,Q4,"[""Customer Support""]","[""Service Quality""]",Mismatch,Decision driver
+UC-0028,Q5,"[""Unwilling to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0028,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0820,Q1,"[""Appliance & AC Repair""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0820,Q2,"[""Convenience & Availability"", ""Trust & Safety""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0820,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0820,Q4,"[""Availability & Scheduling""]","[""Trust & Professional Behaviour""]",Mismatch,Decision driver
+UC-0820,Q5,"[""Unwilling to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0820,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0309,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0309,Q2,"[""Trust & Safety""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0309,Q3,"[""Dissatisfied""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0309,Q4,"[""Trust & Professional Behaviour""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0309,Q5,"[""Unwilling to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0309,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0276,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0276,Q2,"[""Affordable & Transparent Pricing""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0276,Q3,"[""Mixed""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0276,Q4,"[""Price""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0276,Q5,"[""Willing to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0276,Q6,"[""Local Vendor / Known Professional""]","[""None Explicitly Mentioned""]",Mismatch,Alternative provider
+UC-0250,Q1,"[""Appliance & AC Repair""]","[""Appliance & AC Repair""]",Exact match,
+UC-0250,Q2,"[""Quality & Reliability""]","[""Quality & Reliability""]",Exact match,
+UC-0250,Q3,"[""Satisfied""]","[""Satisfied""]",Exact match,
+UC-0250,Q4,"[""Service Quality""]","[""Service Quality""]",Exact match,
+UC-0250,Q5,"[""Willing to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0250,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0155,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0155,Q2,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0155,Q3,"[""Dissatisfied""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0155,Q4,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0155,Q5,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0155,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0815,Q1,"[""Home Repair & Maintenance""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0815,Q2,"[""Trust & Safety""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0815,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0815,Q4,"[""Unknown""]","[""Service Quality""]",Mismatch,Decision driver
+UC-0815,Q5,"[""Unwilling to Return""]",[],AI failed,Unsupported evidence or invalid output
+UC-0815,Q6,"[""None Explicitly Mentioned""]","[""Competitor""]",Mismatch,Alternative provider
+UC-0115,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0115,Q2,"[""Post-service Support""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0115,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0115,Q4,"[""Unknown""]","[""Customer Support""]",Mismatch,Decision driver
+UC-0115,Q5,"[""Unwilling to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0115,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0753,Q1,"[""Home Repair & Maintenance""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0753,Q2,"[""Trust & Safety""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0753,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0753,Q4,"[""Trust & Professional Behaviour""]","[""Trust & Professional Behaviour""]",Exact match,
+UC-0753,Q5,"[""Did Not Book Again""]",[],AI failed,Unsupported evidence or invalid output
+UC-0753,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0819,Q1,"[""Appliance & AC Repair""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0819,Q2,"[""Quality & Reliability""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0819,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0819,Q4,"[""Unknown""]","[""Service Quality""]",Mismatch,Decision driver
+UC-0819,Q5,"[""Unwilling to Return""]",[],AI failed,Unsupported evidence or invalid output
+UC-0819,Q6,"[""Local Vendor / Known Professional""]","[""None Explicitly Mentioned""]",Mismatch,Alternative provider
+UC-0614,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0614,Q2,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0614,Q3,"[""Satisfied""]","[""Satisfied""]",Exact match,
+UC-0614,Q4,"[""Unknown""]","[""Service Quality""]",Mismatch,Decision driver
+UC-0614,Q5,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0614,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0099,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0099,Q2,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0099,Q3,"[""Satisfied""]","[""Satisfied""]",Exact match,
+UC-0099,Q4,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0099,Q5,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0099,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0662,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0662,Q2,"[""Quality & Reliability""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0662,Q3,"[""Dissatisfied""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0662,Q4,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0662,Q5,"[""Unwilling to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0662,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0475,Q1,"[""Cleaning""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0475,Q2,"[""Convenience & Availability""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0475,Q3,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0475,Q4,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0475,Q5,"[""Willing to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0475,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0037,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0037,Q2,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0037,Q3,"[""Satisfied""]","[""Satisfied""]",Exact match,
+UC-0037,Q4,"[""Unknown""]","[""Service Quality""]",Mismatch,Decision driver
+UC-0037,Q5,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0037,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0035,Q1,"[""Cleaning""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0035,Q2,"[""Convenience & Availability"", ""Post-service Support""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0035,Q3,"[""Dissatisfied""]","[""Dissatisfied""]",Exact match,
+UC-0035,Q4,"[""Unknown""]","[""Customer Support""]",Mismatch,Decision driver
+UC-0035,Q5,"[""Unwilling to Return""]",[],AI failed,Unsupported evidence or invalid output
+UC-0035,Q6,"[""None Explicitly Mentioned""]","[""Competitor""]",Mismatch,Alternative provider
+UC-0106,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0106,Q2,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0106,Q3,"[""Satisfied""]","[""Satisfied""]",Exact match,
+UC-0106,Q4,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0106,Q5,"[""Unknown""]",[],AI failed,Unsupported evidence or invalid output
+UC-0106,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,
+UC-0244,Q1,"[""Unknown""]","[""Unknown""]",Exact match,
+UC-0244,Q2,"[""Quality & Reliability""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0244,Q3,"[""Satisfied""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0244,Q4,"[""Service Quality""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0244,Q5,"[""Willing to Return""]","[""Unknown""]",Mismatch,Excessive Unknown
+UC-0244,Q6,"[""None Explicitly Mentioned""]","[""None Explicitly Mentioned""]",Exact match,

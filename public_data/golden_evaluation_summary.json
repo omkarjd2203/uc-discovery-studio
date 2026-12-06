@@ -1,0 +1,300 @@
+{
+  "model": "qwen2.5:3b",
+  "prompt_version": "six-evidence-objects-v2",
+  "evaluation_stage": "Post-correction performance",
+  "planned": 120,
+  "human_reviews": 20,
+  "ai_reviews_with_valid_fields": 20,
+  "ai_reviews": 15,
+  "human_assessments": 120,
+  "comparable": 115,
+  "exact_matches": 60,
+  "mismatches": 55,
+  "partial_matches": 0,
+  "failed": 5,
+  "pending": 0,
+  "strict_agreement": 0.5217391304347826,
+  "end_to_end": 0.5,
+  "informative_agreement": 0.265625,
+  "informative_count": 64,
+  "informative_matches": 17,
+  "exact_review_agreement": 0.06666666666666667,
+  "multi_label_precision": 0.21428571428571427,
+  "multi_label_recall": 0.0967741935483871,
+  "multi_label_f1": 0.13333333333333333,
+  "unknown_agreement": 0.5826086956521739,
+  "human_unknown_recall": 0.8181818181818182,
+  "repeat_agreement": 0.26666666666666666,
+  "repeat_informative_agreement": 0.0,
+  "evidence_grounding_rate": 1.0,
+  "selected_label_evidence_rate": 1.0,
+  "evidence_claims": 28,
+  "grounded_claims": 28,
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "Which service did the customer use?",
+      "human_assessments": 20,
+      "ai_assessments": 20,
+      "exact_matches": 13,
+      "partial_matches": 0,
+      "mismatches": 7,
+      "agreement": 0.65
+    },
+    {
+      "question_id": "Q2",
+      "question": "What was the customer's primary need or expectation?",
+      "human_assessments": 20,
+      "ai_assessments": 20,
+      "exact_matches": 6,
+      "partial_matches": 0,
+      "mismatches": 14,
+      "agreement": 0.3
+    },
+    {
+      "question_id": "Q3",
+      "question": "How was the customer's experience?",
+      "human_assessments": 20,
+      "ai_assessments": 20,
+      "exact_matches": 14,
+      "partial_matches": 0,
+      "mismatches": 6,
+      "agreement": 0.7
+    },
+    {
+      "question_id": "Q4",
+      "question": "What influenced the customer's experience or repeat-booking decision?",
+      "human_assessments": 20,
+      "ai_assessments": 20,
+      "exact_matches": 7,
+      "partial_matches": 0,
+      "mismatches": 13,
+      "agreement": 0.35
+    },
+    {
+      "question_id": "Q5",
+      "question": "What is the customer's repeat-booking behaviour?",
+      "human_assessments": 20,
+      "ai_assessments": 15,
+      "exact_matches": 4,
+      "partial_matches": 0,
+      "mismatches": 11,
+      "agreement": 0.26666666666666666
+    },
+    {
+      "question_id": "Q6",
+      "question": "What alternative did the customer use or consider?",
+      "human_assessments": 20,
+      "ai_assessments": 20,
+      "exact_matches": 16,
+      "partial_matches": 0,
+      "mismatches": 4,
+      "agreement": 0.8
+    }
+  ],
+  "repeat_confusion": [
+    {
+      "human": "Unwilling to Return",
+      "ai": "Unknown",
+      "count": 6
+    },
+    {
+      "human": "Willing to Return",
+      "ai": "Unknown",
+      "count": 5
+    },
+    {
+      "human": "Unknown",
+      "ai": "Unknown",
+      "count": 4
+    }
+  ],
+  "mismatched_labels": [
+    {
+      "question": "Q2",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 14
+    },
+    {
+      "question": "Q5",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 11
+    },
+    {
+      "question": "Q1",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 7
+    },
+    {
+      "question": "Q5",
+      "label": "Unwilling to Return",
+      "direction": "Missing from AI",
+      "count": 6
+    },
+    {
+      "question": "Q3",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 6
+    },
+    {
+      "question": "Q4",
+      "label": "Unknown",
+      "direction": "Missing from AI",
+      "count": 6
+    },
+    {
+      "question": "Q2",
+      "label": "Quality & Reliability",
+      "direction": "Missing from AI",
+      "count": 5
+    },
+    {
+      "question": "Q5",
+      "label": "Willing to Return",
+      "direction": "Missing from AI",
+      "count": 5
+    },
+    {
+      "question": "Q4",
+      "label": "Service Quality",
+      "direction": "Added by AI",
+      "count": 5
+    },
+    {
+      "question": "Q2",
+      "label": "Post-service Support",
+      "direction": "Missing from AI",
+      "count": 4
+    },
+    {
+      "question": "Q4",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 4
+    },
+    {
+      "question": "Q2",
+      "label": "Trust & Safety",
+      "direction": "Missing from AI",
+      "count": 4
+    },
+    {
+      "question": "Q1",
+      "label": "Appliance & AC Repair",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q4",
+      "label": "Service Quality",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q2",
+      "label": "Convenience & Availability",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q3",
+      "label": "Dissatisfied",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q4",
+      "label": "Customer Support",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q4",
+      "label": "Trust & Professional Behaviour",
+      "direction": "Added by AI",
+      "count": 2
+    },
+    {
+      "question": "Q3",
+      "label": "Satisfied",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q4",
+      "label": "Trust & Professional Behaviour",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q6",
+      "label": "Local Vendor / Known Professional",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q6",
+      "label": "None Explicitly Mentioned",
+      "direction": "Added by AI",
+      "count": 2
+    },
+    {
+      "question": "Q1",
+      "label": "Home Repair & Maintenance",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q6",
+      "label": "None Explicitly Mentioned",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q6",
+      "label": "Competitor",
+      "direction": "Added by AI",
+      "count": 2
+    },
+    {
+      "question": "Q4",
+      "label": "Customer Support",
+      "direction": "Added by AI",
+      "count": 2
+    },
+    {
+      "question": "Q1",
+      "label": "Cleaning",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q4",
+      "label": "Availability & Scheduling",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q2",
+      "label": "Affordable & Transparent Pricing",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q3",
+      "label": "Mixed",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q4",
+      "label": "Price",
+      "direction": "Missing from AI",
+      "count": 1
+    }
+  ]
+}

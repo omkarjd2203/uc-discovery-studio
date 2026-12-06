@@ -1,0 +1,4 @@
+﻿input_id,question_id,finding,human_answer,ai_answer,interpretation
+UC-0125,Q3,Missed positive experience,"[""Satisfied""]","[""Unknown""]",The first sentence explicitly praises the professional. Preserve Satisfied when the customer describes the service positively.
+UC-0028,Q5,Human label needs adjudication,"[""Unwilling to Return""]","[""Unknown""]",The complaint explains dissatisfaction but makes no statement about returning. Keep Unknown unless an explicit return decision is present. The human answer is preserved.
+UC-0115,Q3,Missed negative experience,"[""Dissatisfied""]","[""Unknown""]",The review directly criticises the company and lack of support. Dissatisfied is supported without using the star rating.

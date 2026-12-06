@@ -1,0 +1,246 @@
+{
+  "model": "qwen2.5:3b",
+  "prompt_version": "six-numbered-evidence-v1",
+  "evaluation_stage": "Independent validation",
+  "planned": 120,
+  "human_reviews": 20,
+  "ai_reviews_with_valid_fields": 18,
+  "ai_reviews": 3,
+  "human_assessments": 120,
+  "comparable": 80,
+  "exact_matches": 38,
+  "mismatches": 42,
+  "partial_matches": 0,
+  "failed": 40,
+  "pending": 0,
+  "strict_agreement": 0.475,
+  "end_to_end": 0.31666666666666665,
+  "informative_agreement": 0.0,
+  "informative_count": 42,
+  "informative_matches": 0,
+  "exact_review_agreement": 0.0,
+  "multi_label_precision": null,
+  "multi_label_recall": 0.0,
+  "multi_label_f1": 0.0,
+  "unknown_agreement": 0.5,
+  "human_unknown_recall": 1.0,
+  "repeat_agreement": 0.21428571428571427,
+  "repeat_informative_agreement": 0.0,
+  "evidence_grounding_rate": null,
+  "selected_label_evidence_rate": null,
+  "evidence_claims": 0,
+  "grounded_claims": 0,
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "Which service did the customer use?",
+      "human_assessments": 20,
+      "ai_assessments": 14,
+      "exact_matches": 11,
+      "partial_matches": 0,
+      "mismatches": 3,
+      "agreement": 0.7857142857142857
+    },
+    {
+      "question_id": "Q2",
+      "question": "What was the customer's primary need or expectation?",
+      "human_assessments": 20,
+      "ai_assessments": 14,
+      "exact_matches": 5,
+      "partial_matches": 0,
+      "mismatches": 9,
+      "agreement": 0.35714285714285715
+    },
+    {
+      "question_id": "Q3",
+      "question": "How was the customer's experience?",
+      "human_assessments": 20,
+      "ai_assessments": 15,
+      "exact_matches": 1,
+      "partial_matches": 0,
+      "mismatches": 14,
+      "agreement": 0.06666666666666667
+    },
+    {
+      "question_id": "Q4",
+      "question": "What influenced the customer's experience or repeat-booking decision?",
+      "human_assessments": 20,
+      "ai_assessments": 5,
+      "exact_matches": 2,
+      "partial_matches": 0,
+      "mismatches": 3,
+      "agreement": 0.4
+    },
+    {
+      "question_id": "Q5",
+      "question": "What is the customer's repeat-booking behaviour?",
+      "human_assessments": 20,
+      "ai_assessments": 14,
+      "exact_matches": 3,
+      "partial_matches": 0,
+      "mismatches": 11,
+      "agreement": 0.21428571428571427
+    },
+    {
+      "question_id": "Q6",
+      "question": "What alternative did the customer use or consider?",
+      "human_assessments": 20,
+      "ai_assessments": 18,
+      "exact_matches": 16,
+      "partial_matches": 0,
+      "mismatches": 2,
+      "agreement": 0.8888888888888888
+    }
+  ],
+  "repeat_confusion": [
+    {
+      "human": "Unwilling to Return",
+      "ai": "Unknown",
+      "count": 8
+    },
+    {
+      "human": "Willing to Return",
+      "ai": "Unknown",
+      "count": 3
+    },
+    {
+      "human": "Unknown",
+      "ai": "Unknown",
+      "count": 3
+    }
+  ],
+  "mismatched_labels": [
+    {
+      "question": "Q3",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 14
+    },
+    {
+      "question": "Q5",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 11
+    },
+    {
+      "question": "Q2",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 9
+    },
+    {
+      "question": "Q3",
+      "label": "Dissatisfied",
+      "direction": "Missing from AI",
+      "count": 8
+    },
+    {
+      "question": "Q5",
+      "label": "Unwilling to Return",
+      "direction": "Missing from AI",
+      "count": 8
+    },
+    {
+      "question": "Q3",
+      "label": "Satisfied",
+      "direction": "Missing from AI",
+      "count": 5
+    },
+    {
+      "question": "Q2",
+      "label": "Quality & Reliability",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q2",
+      "label": "Post-service Support",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q4",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 3
+    },
+    {
+      "question": "Q5",
+      "label": "Willing to Return",
+      "direction": "Missing from AI",
+      "count": 3
+    },
+    {
+      "question": "Q1",
+      "label": "Unknown",
+      "direction": "Added by AI",
+      "count": 3
+    },
+    {
+      "question": "Q2",
+      "label": "Trust & Safety",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q6",
+      "label": "Local Vendor / Known Professional",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q6",
+      "label": "None Explicitly Mentioned",
+      "direction": "Added by AI",
+      "count": 2
+    },
+    {
+      "question": "Q4",
+      "label": "Service Quality",
+      "direction": "Missing from AI",
+      "count": 2
+    },
+    {
+      "question": "Q4",
+      "label": "Trust & Professional Behaviour",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q2",
+      "label": "Affordable & Transparent Pricing",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q3",
+      "label": "Mixed",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q1",
+      "label": "Home Repair & Maintenance",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q1",
+      "label": "Appliance & AC Repair",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q1",
+      "label": "Cleaning",
+      "direction": "Missing from AI",
+      "count": 1
+    },
+    {
+      "question": "Q2",
+      "label": "Convenience & Availability",
+      "direction": "Missing from AI",
+      "count": 1
+    }
+  ]
+}

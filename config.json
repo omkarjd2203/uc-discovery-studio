@@ -1,0 +1,17 @@
+{
+  "weights": {
+    "reach": 1,
+    "retention": 2,
+    "strength": 1,
+    "controllability": 1,
+    "consistency": 1
+  },
+  "near_duplicate_threshold": 0.93,
+  "seed": 42,
+  "prompt_version": "2",
+  "v2": {
+    "timeout": 45,
+    "segment_chars": 850,
+    "max_prediction_tokens": 480
+  }
+}

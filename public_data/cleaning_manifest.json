@@ -1,0 +1,14 @@
+{
+  "version": "golden-cleaning-v1",
+  "raw": 898,
+  "eligible": 894,
+  "excluded": 4,
+  "exclusion_reasons": {
+    "InstaHelp or mixed InstaHelp": 4
+  },
+  "manual_review": 6,
+  "golden_count": 20,
+  "seed": 42,
+  "source_file": "Urban_Company_Reviews.xlsx",
+  "corpus_fingerprint": "d60aa44d38d5b1d32a40d4e54acfbeed28d3f0bc958d2fe86580d05cc87abfc8"
+}

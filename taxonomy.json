@@ -1,0 +1,476 @@
+{
+  "actual_repeat_status": [
+    "Repeat booking reported",
+    "No repeat booking reported explicitly",
+    "Unknown"
+  ],
+  "repeat_booking_outcome": [
+    "Completed",
+    "Booked but not completed",
+    "Cancelled",
+    "Refunded",
+    "Redo or warranty",
+    "Unknown"
+  ],
+  "repeat_booking_timeline": [
+    "0 to 30 days",
+    "31 to 60 days",
+    "61 to 90 days",
+    "Beyond 90 days",
+    "Unknown"
+  ],
+  "repeat_booking_type": [
+    "Same service",
+    "Different service in same category",
+    "Different category",
+    "Unknown"
+  ],
+  "future_booking_intention": [
+    "Will return",
+    "Might return",
+    "Conditional return",
+    "Will not return",
+    "Unknown"
+  ],
+  "next_service_requirement": [
+    "Service required",
+    "No service required",
+    "Unknown"
+  ],
+  "uc_considered_for_next_service": [
+    "Yes",
+    "No",
+    "Unknown"
+  ],
+  "default_service_provider": [
+    "Urban Company",
+    "Local vendor",
+    "Independent professional",
+    "Competitor",
+    "No fixed provider",
+    "Unknown"
+  ],
+  "actual_next_provider": [
+    "Urban Company",
+    "Local vendor",
+    "Competitor",
+    "Direct professional contact",
+    "DIY",
+    "Family or friends",
+    "Other",
+    "Unknown"
+  ],
+  "preferred_provider": [
+    "Urban Company",
+    "Local provider",
+    "Competitor",
+    "No preference",
+    "Unknown"
+  ],
+  "provider_switching": [
+    "Urban Company to local vendor",
+    "Local vendor to Urban Company",
+    "Urban Company to competitor",
+    "Competitor to Urban Company",
+    "No switching explicitly reported",
+    "Unknown"
+  ],
+  "existing_vendor_relationship": [
+    "Established",
+    "Newly discovered",
+    "No existing vendor",
+    "Unknown"
+  ],
+  "same_professional_preference": [
+    "Yes",
+    "No",
+    "Unknown"
+  ],
+  "service_need_trigger": [
+    "Equipment breakdown",
+    "Preventive maintenance",
+    "Routine cleaning",
+    "Hygiene",
+    "Seasonal requirement",
+    "Festival",
+    "Special occasion",
+    "Emergency",
+    "Moving house",
+    "Personal grooming",
+    "Recurring household requirement",
+    "Other",
+    "Unknown"
+  ],
+  "requirement_type": [
+    "Planned",
+    "Unplanned",
+    "Recurring",
+    "Emergency",
+    "Unknown"
+  ],
+  "urgency": [
+    "Immediate",
+    "Same day",
+    "Within a week",
+    "Flexible",
+    "Unknown"
+  ],
+  "service_frequency": [
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Seasonal",
+    "Annual",
+    "Occasional",
+    "One-time",
+    "Unknown"
+  ],
+  "decision_behaviour": [
+    "Books immediately",
+    "Compares prices",
+    "Asks for recommendations",
+    "Contacts existing vendor",
+    "Searches online",
+    "Delays service",
+    "Attempts DIY",
+    "Unknown"
+  ],
+  "sentiment": [
+    "Positive",
+    "Negative",
+    "Neutral",
+    "Mixed"
+  ],
+  "satisfaction": [
+    "Satisfied",
+    "Dissatisfied",
+    "Partially satisfied",
+    "Unknown"
+  ],
+  "journey_stage": [
+    "Service need identification",
+    "Provider consideration",
+    "Service discovery",
+    "Service selection",
+    "Booking",
+    "Scheduling",
+    "Service delivery",
+    "Payment",
+    "Post-service",
+    "Next service requirement",
+    "Repeat booking"
+  ],
+  "motivation": [
+    "Convenience",
+    "Trust",
+    "Safety",
+    "Reliability",
+    "Professional expertise",
+    "Transparent pricing",
+    "Affordability",
+    "Speed",
+    "Availability",
+    "Predictable service quality",
+    "Warranty",
+    "Familiarity",
+    "Personal relationship",
+    "Hygiene",
+    "Time saving",
+    "Brand reputation",
+    "Discounts",
+    "Previous positive experience"
+  ],
+  "pain_point": [
+    "Poor service quality",
+    "Inconsistent service quality",
+    "High pricing",
+    "Hidden charges",
+    "Unavailable slots",
+    "Professional unavailable",
+    "Late arrival",
+    "Cancellation",
+    "Rescheduling",
+    "Unprofessional behaviour",
+    "Lack of trust",
+    "Safety concerns",
+    "Poor customer support",
+    "Refund issues",
+    "Warranty issues",
+    "Unresolved complaints",
+    "Service selection confusion",
+    "Lack of category awareness",
+    "Difficulty finding relevant service",
+    "App usability",
+    "Payment issues",
+    "Lack of professional continuity",
+    "Pressure to pay outside the platform",
+    "Better local alternatives",
+    "Other"
+  ],
+  "post_service_expectation": [
+    "Quality assurance",
+    "Warranty",
+    "Follow-up",
+    "Maintenance guidance",
+    "Preventive care",
+    "Service durability",
+    "Support availability",
+    "Complaint resolution",
+    "Professional continuity",
+    "Service reminders",
+    "Transparent final billing",
+    "Service history",
+    "Personalized recommendations",
+    "No additional expectation explicitly stated",
+    "Other",
+    "Unknown"
+  ],
+  "off_app_behaviour": [
+    "Existing local vendor",
+    "Direct contact with professional",
+    "Neighbours",
+    "Family",
+    "Friends",
+    "WhatsApp groups",
+    "Google search",
+    "Local community groups",
+    "Housing society recommendations",
+    "Competitor platforms",
+    "DIY",
+    "Delaying or avoiding service",
+    "Other",
+    "Unknown"
+  ],
+  "unmet_need": [
+    "Faster availability",
+    "Predictable pricing",
+    "Consistent quality",
+    "Reliable professionals",
+    "Same professional availability",
+    "Better service recommendations",
+    "Better issue diagnosis",
+    "Service customization",
+    "Flexible scheduling",
+    "Better post-service support",
+    "Preventive maintenance",
+    "Trust and safety",
+    "Long-term service relationships",
+    "Cross-category support",
+    "Other emerging needs"
+  ],
+  "primary_pain_point": [
+    "Poor service quality",
+    "Inconsistent service quality",
+    "High pricing",
+    "Hidden charges",
+    "Unavailable slots",
+    "Professional unavailable",
+    "Late arrival",
+    "Cancellation",
+    "Rescheduling",
+    "Unprofessional behaviour",
+    "Lack of trust",
+    "Safety concerns",
+    "Poor customer support",
+    "Refund issues",
+    "Warranty issues",
+    "Unresolved complaints",
+    "Service selection confusion",
+    "Lack of category awareness",
+    "Difficulty finding relevant service",
+    "App usability",
+    "Payment issues",
+    "Lack of professional continuity",
+    "Pressure to pay outside the platform",
+    "Better local alternatives",
+    "Other"
+  ],
+  "customer_type": [
+    "First-time customer",
+    "Existing customer",
+    "Frequent customer",
+    "Unknown"
+  ],
+  "household_type": [
+    "Family",
+    "Working couple",
+    "Single-person household",
+    "Shared household",
+    "Other",
+    "Unknown"
+  ],
+  "acquisition_channel": [
+    "Referral",
+    "Google search",
+    "Advertisement",
+    "Social media",
+    "Word of mouth",
+    "Organic discovery",
+    "Other",
+    "Unknown"
+  ],
+  "v2": {
+    "friction_category": {
+      "Pricing": [
+        "Price creep",
+        "Hidden add-ons",
+        "Unexpected consumable charges",
+        "Checkout price mismatch",
+        "Unexpected inspection fees",
+        "High service charges",
+        "Local pricing advantage",
+        "Discount dependency"
+      ],
+      "Availability": [
+        "Weekend slot scarcity",
+        "No immediate availability",
+        "Slot visibility before payment",
+        "Professional unavailable",
+        "Last-minute cancellation"
+      ],
+      "Reliability": [
+        "Silent rescheduling",
+        "Professional no-show",
+        "Late arrival",
+        "Repeated schedule changes",
+        "Unstable professional allocation"
+      ],
+      "Service quality": [
+        "Incomplete work",
+        "Scope and delivery mismatch",
+        "Recurring problem after repair",
+        "Inconsistent quality",
+        "Property damage",
+        "Lack of professional expertise"
+      ],
+      "Trust": [
+        "Unnecessary part replacement",
+        "Diagnosis credibility",
+        "Misleading service claims",
+        "Lack of price transparency",
+        "Safety concerns",
+        "Unprofessional conduct"
+      ],
+      "Professional continuity": [
+        "Same-professional rebooking",
+        "Trust in individual professional",
+        "Preference for familiar professional",
+        "Direct professional contact",
+        "Professional inconsistency"
+      ],
+      "Post-service": [
+        "Inaccessible human support",
+        "Unresolved complaint",
+        "Refund friction",
+        "Warranty friction",
+        "Lack of follow-up",
+        "Lack of repair accountability",
+        "Service durability concerns"
+      ],
+      "Repeat convenience": [
+        "Difficult repeat booking",
+        "Lack of maintenance reminders",
+        "Missed service recall",
+        "Lack of service history",
+        "Repeat service identification"
+      ],
+      "Local competition": [
+        "Established local vendor relationship",
+        "Faster local service",
+        "Local pricing advantage",
+        "Familiarity and personal trust",
+        "Flexible scheduling",
+        "Local second opinion"
+      ],
+      "Awareness and discovery": [
+        "Lack of category awareness",
+        "Service selection confusion",
+        "Difficulty identifying required service",
+        "Inadequate service information",
+        "Cross-category discovery barriers"
+      ],
+      "Other": [
+        "Emerging evidence-supported friction"
+      ]
+    },
+    "positive_value": [
+      "Professional expertise",
+      "Polite professional behaviour",
+      "Clean and hygienic execution",
+      "Reliable service quality",
+      "Transparent pricing",
+      "Convenient booking",
+      "Time saving",
+      "Trusted brand",
+      "Safe in-home experience",
+      "Affordable service",
+      "Effective issue resolution",
+      "Successful repair",
+      "Same-professional trust",
+      "Positive long-term experience",
+      "Ease of repeat booking"
+    ],
+    "service_category": [
+      "AC & Appliance Repair",
+      "Salon & Grooming",
+      "Home Cleaning",
+      "Bathroom Cleaning",
+      "Sofa & Carpet Cleaning",
+      "Pest Control",
+      "Plumbing",
+      "Electrical",
+      "Carpentry",
+      "Painting",
+      "Water Purifier Services",
+      "Other",
+      "Unknown"
+    ],
+    "journey_stage": [
+      "Need identification",
+      "Provider consideration",
+      "Service discovery",
+      "Service selection",
+      "Price evaluation",
+      "Slot selection",
+      "Booking",
+      "Service delivery",
+      "Post-service",
+      "Future service requirement",
+      "Repeat booking"
+    ],
+    "actual_repeat_status": [
+      "Reported repeat",
+      "Explicit non-repeat"
+    ],
+    "repeat_booking_outcome": [
+      "Completed",
+      "Booked",
+      "Cancelled",
+      "Refunded",
+      "Redo or warranty"
+    ],
+    "future_intention": [
+      "Positive",
+      "Negative",
+      "Conditional"
+    ],
+    "customer_relationship": [
+      "First-time customer",
+      "Repeat customer reported",
+      "Long-term customer reported"
+    ],
+    "provider_preference": [
+      "Urban Company",
+      "Local vendor",
+      "Individual professional",
+      "Competitor",
+      "No preference"
+    ],
+    "actual_repeat_time_window": [
+      "Days 1-30",
+      "Days 31-60",
+      "Days 61-90",
+      "Beyond 90 days"
+    ]
+  }
+}
